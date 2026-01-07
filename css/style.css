@@ -11,6 +11,11 @@
   font-family: "Inter", sans-serif;
 }
 
+h2 {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
 body {
   color: var(--dark);
   background: #fff;
@@ -303,5 +308,100 @@ section {
   /* Отступы секций */
   section {
     padding: 60px 15px;
+  }
+}
+/* ===== НАВИГАЦИЯ ===== */
+.header {
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Логотип */
+.logo {
+  font-weight: 700;
+  font-size: 24px;
+  color: #4caf50;
+  letter-spacing: 1px;
+}
+
+/* Ссылки меню */
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.nav a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  color: #333;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Подчеркивание при hover */
+.nav a::after {
+  content: "";
+  display: block;
+  height: 2px;
+  width: 0;
+  background: #4caf50;
+  transition: width 0.3s ease;
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* Hover эффект */
+.nav a:hover {
+  color: #4caf50;
+}
+
+/* Кнопка рядом с меню */
+.btn--small {
+  background: linear-gradient(135deg, #4caf50, #3e8e41);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.btn--small:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== АДАПТИВ НАВИГАЦИИ ===== */
+@media (max-width: 768px) {
+  .header__inner {
+    flex-direction: column;
+    height: auto;
+  }
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin: 10px 0;
+  }
+  .nav a {
+    font-size: 14px;
   }
 }
