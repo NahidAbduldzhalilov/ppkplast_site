@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ППК — переработка пластика</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <div class="logo">ППК</div>
+        <nav class="nav">
+          <a href="#about">О компании</a>
+          <a href="#services">Услуги</a>
+          <a href="#products">Продукция</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+        <button class="btn btn--small" id="openModal">Заказать прайс</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero__content fade-in">
+        <h1>Переработка пластика<br />полного цикла</h1>
+        <p>Экологичное производство полиэтиленовой продукции</p>
+        <div class="hero__buttons">
+          <a href="#products" class="btn">Продукция</a>
+          <a href="#contacts" class="btn btn--outline">Связаться</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="advantages" id="about">
+      <div class="container grid-4">
+        <div class="card fade-in">Собственное производство</div>
+        <div class="card fade-in">Экологичный цикл</div>
+        <div class="card fade-in">Современное оборудование</div>
+        <div class="card fade-in">Контроль качества</div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="fade-in">Наши услуги</h2>
+        <div class="grid-4">
+          <div class="service-card fade-in">Сбор и сортировка</div>
+          <div class="service-card fade-in">Грануляция пластика</div>
+          <div class="service-card fade-in">Экструзия плёнки</div>
+          <div class="service-card fade-in">Производство пакетов</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="container">
+        <h2 class="fade-in">Продукция</h2>
+        <div class="grid-3">
+          <div class="product-card fade-in">
+            <img src="img/product1.jpg" alt="" />
+            <h3>Пластиковая гранула</h3>
+          </div>
+          <div class="product-card fade-in">
+            <img src="img/product2.jpg" alt="" />
+            <h3>Полиэтиленовая плёнка</h3>
+          </div>
+          <div class="product-card fade-in">
+            <img src="img/product3.jpg" alt="" />
+            <h3>Пакеты</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps">
+      <div class="container">
+        <h2 class="fade-in">Как мы работаем</h2>
+        <div class="steps__line fade-in">
+          <span>Заявка</span>
+          <span>Согласование</span>
+          <span>Производство</span>
+          <span>Доставка</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="container contacts__grid">
+        <div class="fade-in">
+          <h2>Контакты</h2>
+          <p>+7 (8112) 64-75-20</p>
+          <p>info@ppkplast.ru</p>
+          <p>Псковская область, г. Плюсса</p>
+        </div>
+        <form class="form fade-in">
+          <input type="text" placeholder="Ваше имя" />
+          <input type="tel" placeholder="Телефон" />
+          <textarea placeholder="Сообщение"></textarea>
+          <button class="btn">Отправить</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">© ППК, 2026</div>
+    </footer>
+
+    <!-- Модальное окно -->
+    <div class="modal" id="modal">
+      <div class="modal__content">
+        <span class="modal__close" id="closeModal">×</span>
+        <h3>Запросить прайс</h3>
+        <input type="text" placeholder="Компания" />
+        <input type="email" placeholder="Email" />
+        <button class="btn">Отправить</button>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
